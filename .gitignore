@@ -37,5 +37,3 @@ desktop.ini
 *.swp
 
 
-# CogOS state stays on this device; only the workshop's own repositories track it.
-/.cogos/

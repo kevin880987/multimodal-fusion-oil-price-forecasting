@@ -1,0 +1,10 @@
+# What git keeps of this folder, per mind.skill.entries.repo.placement.docs.placement.
+# Rendered by cogos; a line of your own here makes the file yours.
+/*
+!/.gitignore
+!/guards/
+!/permissions.json
+!/delivery-gates.json
+!/module_size_baseline.json
+!/toolchains.json
+!/project.json
